@@ -47,7 +47,7 @@ An end-to-end automation system for an e-commerce operation, built in a demo env
 
 ### ✨ About me
 
-- 🎓 Digital Management & Innovation Engineering: all coursework completed, finishing my professional internship
+- 🎓 Digital Business Management & Innovation Engineering: all coursework completed, finishing my professional internship
 - 📣 Training in digital marketing and advertising
 - 🗣️ Native Spanish speaker
 - 🌎 Based in Chile · Open to remote roles
