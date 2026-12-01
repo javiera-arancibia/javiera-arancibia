@@ -17,14 +17,14 @@ My background is in **digital management and innovation**: I analyze how a busin
 
 ### 🚀 Automation lab (in progress)
 
-An end-to-end automation system for an e-commerce operation, built in a demo environment with test data.
+An end-to-end operations system for **Stockelo**, a B2B SaaS that keeps online stores' inventory in sync across sales channels. It follows each customer from first contact to support. Stockelo is a demo company I designed to show the full system working end to end, with realistic test data in Spanish and English.
 
 | Project | What it does | Stack |
 |---|---|---|
-| 📥 **Smart request triage** | Reads incoming requests, classifies them with AI and routes each one to the right team | n8n · AI agent · webhooks |
-| 📄 **Document processor** | Pulls data from invoices and forms into a spreadsheet | Make · AI |
+| 📥 **AI lead qualification** | Extracts lead data with AI, lets clear rules pick the plan and asks a human to approve big accounts | n8n · AI · webhooks |
+| 📄 **Customer onboarding** | Reads purchase orders and onboarding forms, validates the data and updates HubSpot | Make · AI |
 | 📊 **Weekly KPI report** | Queries business data with SQL and updates a dashboard automatically | SQL · Looker Studio |
-| 💬 **Customer support agent** | Answers questions from company documents and hands off to a human when needed | AI agent · RAG |
+| 💬 **Support agent** | Answers from the company's help center in two languages and hands off to a human when needed | AI agent · RAG |
 
 ### 🧭 How I work
 
